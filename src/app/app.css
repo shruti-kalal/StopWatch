@@ -1,0 +1,21 @@
+.container {
+    text-align: center;
+    margin-top: 50px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .time {
+    font-size: 48px;
+    margin: 20px 0;
+    font-weight: bold;
+  }
+  
+  .buttons button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .container h1{
+    color: brown;
+  }
